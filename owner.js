@@ -18,7 +18,7 @@ function renderInventory(values = storedStock()) {
     const rows = categoryProducts.map((product) => {
       const quantity = values[product.id] ?? product.stock;
       const productImage = product.productImage || `${product.id}.jpg`;
-      return `<label class="product-row" for="stock-${product.id}"><img src="assets/snacks/products/${productImage}" alt=""><span class="product-name"><strong>${product.brand}</strong><span>${product.name}</span></span><span class="quantity"><small>QUANTITY</small><input id="stock-${product.id}" name="${product.id}" type="number" min="0" max="999" step="1" value="${quantity}" inputmode="numeric"></span></label>`;
+      return `<label class="product-row" for="stock-${product.id}"><img src="assets/snacks/products/${productImage}?v=20260724-2" alt=""><span class="product-name"><strong>${product.brand}</strong><span>${product.name}</span></span><span class="quantity"><small>QUANTITY</small><input id="stock-${product.id}" name="${product.id}" type="number" min="0" max="999" step="1" value="${quantity}" inputmode="numeric"></span></label>`;
     }).join('');
     return `<section class="inventory-group"><h2>${categoryNames[category]} <span>${categoryProducts.length}</span></h2>${rows}</section>`;
   }).join('');

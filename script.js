@@ -24,7 +24,7 @@ function renderCategory(category) {
   grid.innerHTML = items.map((item) => {
     const quantity = Math.max(0, Number(stock[item.id] ?? item.stock) || 0);
     const productImage = item.productImage || `${item.id}.jpg`;
-    return `<article class="snack-card" data-id="${item.id}"><div class="snack-visual product-cutout"><img src="assets/snacks/products/${productImage}" alt="${item.brand} ${item.name}"></div><div class="snack-body"><p class="brand-name">${item.brand}</p><div class="card-title"><h3>${item.name}</h3><strong>$${item.price.toFixed(2)}</strong></div><div class="allergen-only"><span>Allergens</span><strong>${item.allergens}</strong></div>${stockMarkup(quantity)}</div></article>`;
+    return `<article class="snack-card" data-id="${item.id}"><div class="snack-visual product-cutout"><img src="assets/snacks/products/${productImage}?v=20260724-2" alt="${item.brand} ${item.name}"></div><div class="snack-body"><p class="brand-name">${item.brand}</p><div class="card-title"><h3>${item.name}</h3><strong>$${item.price.toFixed(2)}</strong></div><div class="allergen-only"><span>Allergens</span><strong>${item.allergens}</strong></div>${stockMarkup(quantity)}</div></article>`;
   }).join('');
   itemCount.textContent = `${items.length} ${category} available`;
 }
