@@ -74,30 +74,58 @@
 #store-status.closed { color: #9b3d32; }
 #store-status.closed .status-dot { background: #c94a3c; box-shadow: 0 0 0 4px #f1d9d4; }
 
-.creator-credit { text-align: center; }
-.creator-credit small { color: #91aa9b; font-size: 9px; font-weight: 800; letter-spacing: 1.5px; }
-.creator-credit p { margin: 3px 0 0; color: #d1ddd5; }
-
-.creator-intro {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  width: fit-content;
+.mia-intentions {
+  display: grid;
+  gap: 4px;
   max-width: 590px;
   margin: 0 0 26px;
-  padding: 10px 14px;
-  border-left: 3px solid #e9b949;
+  padding: 14px 16px;
+  border: 1px solid #dcd8ce;
+  border-left: 4px solid #e9b949;
   background: #fffdf8;
   color: #5f6862;
-  font-size: 13px;
+  font-size: 15px;
+  box-shadow: 5px 5px 0 #e5dfd1;
 }
 
-.creator-intro strong {
-  flex: none;
+.mia-intentions strong {
   color: #235c43;
+  font-weight: 800;
 }
 
 @media (max-width: 650px) {
-  .creator-credit { text-align: left; }
-  .creator-intro { align-items: flex-start; flex-direction: column; gap: 3px; }
+  .mia-intentions { font-size: 14px; }
+}
+
+@font-face {
+  font-family: "KG Perfect Penmanship";
+  src: url("assets/fonts/kg-perfect-penmanship.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+html, body, button, input, select, textarea,
+.hero h1, .section-heading h2, .pickup h2, .card-title h3,
+.brand-mark, .filter, .button {
+  font-family: "KG Perfect Penmanship", cursive !important;
+}
+
+.quick-card-payment {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 15px 24px;
+  border-top: 1px solid #dcd8ce;
+  background: #f5f1e8;
+}
+
+.quick-card-payment small {
+  color: #69716b;
+}
+
+.quick-card-payment strong {
+  color: #235c43;
+  font-size: 17px;
 }

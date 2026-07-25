@@ -4,6 +4,19 @@
   align-items: start;
 }
 
+@font-face {
+  font-family: "KG Perfect Penmanship";
+  src: url("assets/fonts/kg-perfect-penmanship.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+html, body, button, input, select, textarea, h1,
+.brand, .brand span, .inventory-group h2, .inventory-group h2 span {
+  font-family: "KG Perfect Penmanship", cursive !important;
+}
+
 .inventory-group:nth-child(odd) {
   border-right: 1px solid var(--line);
 }

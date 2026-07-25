@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Check The Snack Shack's current snack stock, prices, allergens, location, and lunch-time hours.">
-  <title>The Snack Shack | Quick student snacks</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="photos.css">
+  <title>The Snack Shack | Quick snacks</title>
+  <link rel="stylesheet" href="styles.css?v=20260724-4">
+  <link rel="stylesheet" href="photos.css?v=20260724-4">
 </head>
 <body>
   <header class="site-header">
@@ -14,30 +14,32 @@
       <span class="brand-mark" aria-hidden="true">S</span>
       <span>The Snack Shack</span>
     </a>
-    <a class="pickup-link" href="#pickup">Pickup info <span aria-hidden="true">↓</span></a>
   </header>
 
   <main id="top">
     <section class="hero" aria-labelledby="page-title">
       <div class="hero-copy">
         <p class="eyebrow" id="store-status"><span class="status-dot"></span> Open today at lunch</p>
-        <p class="creator-intro"><strong>Made by Mia</strong><span>Mia created this website to help students choose a snack quickly and spend less time waiting at lunch.</span></p>
+        <aside class="mia-intentions" aria-label="Mia's intentions for The Snack Shack">
+          <strong>Mia’s intention</strong>
+          <span>Make choosing a snack simple: see what is available, decide quickly, and spend less time searching.</span>
+        </aside>
         <h1 id="page-title">Pick it now.<br><em>Grab it fast.</em></h1>
-        <p class="intro">See what’s in stock before you walk over. Prices, ingredients, and allergens are all right here.</p>
+        <p class="intro">See what’s in stock before you walk over. Prices, availability, and allergens are all right here.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#snacks">Browse snacks</a>
-          <a class="text-link" href="#pickup">Where to find us <span aria-hidden="true">→</span></a>
         </div>
       </div>
-      <aside class="quick-card" aria-label="Today's pickup details">
+      <aside class="quick-card" id="pickup-details" aria-label="Today's pickup details">
         <div class="quick-card-top">
           <span>Today’s window</span>
           <strong>12:05–12:45 PM</strong>
         </div>
         <div class="quick-card-bottom">
           <span class="pin" aria-hidden="true">●</span>
-          <div><small>Find us at</small><strong>Student Center · Table 4</strong></div>
+          <div><small>Find us at</small><strong>Main Hall · Table 4</strong></div>
         </div>
+        <div class="quick-card-payment"><small>Payment</small><strong>Cash only</strong></div>
       </aside>
     </section>
 
@@ -63,14 +65,10 @@
       <div class="snack-grid" id="snack-grid"></div>
     </section>
 
-    <section class="pickup" id="pickup" aria-labelledby="pickup-title">
-      <div><p class="eyebrow light">Quick pickup</p><h2 id="pickup-title">Know before you go.</h2><p>Choose here, then tell the student volunteer what you want. Payment is made in person.</p></div>
-      <div class="pickup-details"><div><span aria-hidden="true">⌖</span><p><small>LOCATION</small><strong>Student Center<br>Table 4</strong></p></div><div><span aria-hidden="true">◷</span><p><small>HOURS</small><strong>Mon–Fri<br>12:05–12:45 PM</strong></p></div><div><span aria-hidden="true">$</span><p><small>PAYMENT</small><strong>Cash or<br>student card</strong></p></div></div>
-    </section>
   </main>
 
-  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">S</span><span>The Snack Shack</span></a><div class="creator-credit"><small>CREATED BY</small><p>Mia made this website.</p></div><a href="#snacks">Back to snacks ↑</a></footer>
-  <script src="catalog.js?v=20260719-8"></script>
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">S</span><span>The Snack Shack</span></a></footer>
+  <script src="catalog.js?v=20260724-5"></script>
   <script src="script.js?v=20260724-2"></script>
 </body>
 </html>
