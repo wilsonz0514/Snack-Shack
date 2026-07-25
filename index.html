@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Check The Snack Shack's current snack stock, prices, allergens, location, and lunch-time hours.">
+  <title>The Snack Shack | Quick student snacks</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="photos.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="The Snack Shack home">
+      <span class="brand-mark" aria-hidden="true">S</span>
+      <span>The Snack Shack</span>
+    </a>
+    <a class="pickup-link" href="#pickup">Pickup info <span aria-hidden="true">↓</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow" id="store-status"><span class="status-dot"></span> Open today at lunch</p>
+        <p class="creator-intro"><strong>Made by Mia</strong><span>Mia created this website to help students choose a snack quickly and spend less time waiting at lunch.</span></p>
+        <h1 id="page-title">Pick it now.<br><em>Grab it fast.</em></h1>
+        <p class="intro">See what’s in stock before you walk over. Prices, ingredients, and allergens are all right here.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#snacks">Browse snacks</a>
+          <a class="text-link" href="#pickup">Where to find us <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <aside class="quick-card" aria-label="Today's pickup details">
+        <div class="quick-card-top">
+          <span>Today’s window</span>
+          <strong>12:05–12:45 PM</strong>
+        </div>
+        <div class="quick-card-bottom">
+          <span class="pin" aria-hidden="true">●</span>
+          <div><small>Find us at</small><strong>Student Center · Table 4</strong></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="catalog" id="snacks" aria-labelledby="snacks-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Today’s selection</p>
+          <h2 id="snacks-title">What are you craving?</h2>
+        </div>
+        <p id="item-count" class="item-count" aria-live="polite">4 pretzels available</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter snacks by category">
+        <button class="filter active" type="button" data-filter="pretzels" aria-pressed="true">Pretzels <span>4</span></button>
+        <button class="filter" type="button" data-filter="popcorn" aria-pressed="false">Popcorn <span>4</span></button>
+        <button class="filter" type="button" data-filter="chips" aria-pressed="false">Chips <span>8</span></button>
+        <button class="filter" type="button" data-filter="cookies" aria-pressed="false">Cookies <span>2</span></button>
+        <button class="filter" type="button" data-filter="fruits" aria-pressed="false">Fruits <span>5</span></button>
+        <button class="filter" type="button" data-filter="candy" aria-pressed="false">Candy <span>6</span></button>
+        <button class="filter" type="button" data-filter="beverages" aria-pressed="false">Beverages <span>7</span></button>
+      </div>
+
+      <div class="snack-grid" id="snack-grid"></div>
+    </section>
+
+    <section class="pickup" id="pickup" aria-labelledby="pickup-title">
+      <div><p class="eyebrow light">Quick pickup</p><h2 id="pickup-title">Know before you go.</h2><p>Choose here, then tell the student volunteer what you want. Payment is made in person.</p></div>
+      <div class="pickup-details"><div><span aria-hidden="true">⌖</span><p><small>LOCATION</small><strong>Student Center<br>Table 4</strong></p></div><div><span aria-hidden="true">◷</span><p><small>HOURS</small><strong>Mon–Fri<br>12:05–12:45 PM</strong></p></div><div><span aria-hidden="true">$</span><p><small>PAYMENT</small><strong>Cash or<br>student card</strong></p></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">S</span><span>The Snack Shack</span></a><div class="creator-credit"><small>CREATED BY</small><p>Mia made this website.</p></div><a href="#snacks">Back to snacks ↑</a></footer>
+  <script src="catalog.js?v=20260719-8"></script>
+  <script src="script.js?v=20260719-8"></script>
+</body>
+</html>
